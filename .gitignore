@@ -1,0 +1,14 @@
+# Ignore everything
+*
+
+# Allow selected files only
+!googl_data_2020_2025.csv
+!google_cleaned_data.csv
+!output.csv
+!Statistic Assignment.R
+!Statistics Data Preprocessing.ipynb
+!Time Series Analysis and Forecasting of Google Stock Price.pdf
+
+# Allow README and gitignore
+!README.md
+!.gitignore
